@@ -98,7 +98,6 @@ semestral-work-ite/
 │   ├── __init__.py
 │   ├── test_calculator.py
 │   └── test_interface.py
-├── .gitignore
 ├── LICENSE
 ├── main.py
 ├── README.md
